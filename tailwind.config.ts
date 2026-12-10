@@ -1,4 +1,4 @@
-import type { Config } from 'tailwindcss'
+import type { Config } from 'tailwindcss';
 
 const config: Config = {
   content: [
@@ -9,38 +9,33 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        ink: '#0E1015',
-        ink2: '#5A6072',
-        brand: { DEFAULT: '#2D6FF2', dark: '#1F4FB8', light: '#E8EFFE' },
+        ink: '#0F172A',
+        ink2: '#475569',
+        line: '#E2E8F0',
+        brand: {
+          DEFAULT: '#1E3A8A',
+          dark: '#172554',
+          light: '#EFF6FF',
+        },
+        trust: '#0F766E',
         surface: '#FFFFFF',
-        bg: '#F4F5FA',
-        star: '#F5B400',
+        bg: '#F8FAFC',
       },
       fontFamily: {
         display: ['var(--font-manrope)', 'sans-serif'],
         sans: ['var(--font-inter)', 'sans-serif'],
       },
       borderRadius: {
-        card: '16px',
+        card: '14px',
         pill: '999px',
       },
       boxShadow: {
-        card: '0 8px 24px rgba(20,30,60,0.06)',
-        cardHover: '0 16px 40px rgba(20,30,60,0.10)',
+        card: '0 1px 2px rgba(15, 23, 42, 0.04), 0 8px 24px -6px rgba(15, 23, 42, 0.06)',
+        cardHover: '0 4px 12px rgba(15, 23, 42, 0.05), 0 16px 32px -8px rgba(15, 23, 42, 0.10)',
       },
-      keyframes: {
-        float: {
-          '0%, 100%': { transform: 'translateY(0)' },
-          '50%': { transform: 'translateY(-20px)' },
-        }
-      },
-      animation: {
-        float: 'float 6s ease-in-out infinite',
-        'float-delayed': 'float 8s ease-in-out infinite 2s',
-        'float-slow': 'float 10s ease-in-out infinite 1s',
-      }
     },
   },
   plugins: [],
-}
-export default config
+};
+
+export default config;

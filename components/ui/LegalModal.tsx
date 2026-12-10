@@ -1,7 +1,9 @@
 'use client';
+
 import { X } from 'lucide-react';
 import { useTranslations } from 'next-intl';
 import { useEffect } from 'react';
+import { Button } from './Button';
 
 interface LegalModalProps {
   isOpen: boolean;
@@ -27,36 +29,33 @@ export function LegalModal({ isOpen, onClose, type }: LegalModalProps) {
 
   return (
     <div className="fixed inset-0 z-[100] flex items-center justify-center p-4 md:p-6">
-      <div 
-        className="absolute inset-0 bg-ink/60 backdrop-blur-sm"
+      <div
+        className="absolute inset-0 bg-ink/50 backdrop-blur-sm"
         onClick={onClose}
       />
-      <div className="relative w-full max-w-4xl max-h-[85vh] bg-white rounded-card shadow-2xl overflow-hidden flex flex-col">
-        <div className="p-6 border-b flex items-center justify-between bg-white sticky top-0 z-10">
-          <h2 className="text-2xl font-black text-ink">
+      <div className="relative w-full max-w-2xl max-h-[85vh] bg-white rounded-card shadow-cardHover border border-line overflow-hidden flex flex-col">
+        <div className="px-6 py-5 border-b border-line flex items-center justify-between bg-white">
+          <h2 className="text-xl font-bold text-ink">
             {type === 'privacy' ? t('privacyTitle') : t('termsTitle')}
           </h2>
-          <button 
+          <button
+            type="button"
             onClick={onClose}
-            className="p-2 hover:bg-bg rounded-full transition-colors"
+            aria-label={t('close')}
+            className="p-1.5 hover:bg-slate-100 rounded-lg transition-colors text-ink2 hover:text-ink"
           >
-            <X className="w-6 h-6 text-ink" />
+            <X className="w-5 h-5" />
           </button>
         </div>
-        
-        <div className="p-8 overflow-y-auto max-w-none text-ink2 leading-relaxed space-y-4">
-          <div className="text-lg">
-            {type === 'privacy' ? t('privacyBody') : t('termsBody')}
-          </div>
+
+        <div className="p-6 overflow-y-auto text-ink2 text-base leading-relaxed">
+          <p>{type === 'privacy' ? t('privacyBody') : t('termsBody')}</p>
         </div>
-        
-        <div className="p-6 border-t bg-bg/30 flex justify-end">
-          <button 
-            onClick={onClose}
-            className="px-8 py-3 bg-brand text-white font-bold rounded-pill hover:bg-brand-dark transition-all"
-          >
+
+        <div className="px-6 py-4 border-t border-line bg-slate-50 flex justify-end">
+          <Button type="button" onClick={onClose} className="h-10 px-6">
             {t('close')}
-          </button>
+          </Button>
         </div>
       </div>
     </div>

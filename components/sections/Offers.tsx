@@ -1,43 +1,96 @@
 'use client';
+
 import { useTranslations } from 'next-intl';
 import { Reveal } from '../ui/Reveal';
 import { Card } from '../ui/Card';
-import { Home, User, Landmark } from 'lucide-react';
+import { User, Home, Landmark, ArrowUpRight } from 'lucide-react';
+import { useLoanSelection } from '../providers/LoanContext';
 
 export function Offers() {
   const t = useTranslations('offers');
-  
+  const { applySelection } = useLoanSelection();
+
   const offers = [
-    { id: 'conso', icon: User, title: t('conso.title'), desc: t('conso.desc'), amount: t('conso.amount') },
-    { id: 'immo', icon: Home, title: t('immo.title'), desc: t('immo.desc'), amount: t('immo.amount') },
-    { id: 'travaux', icon: Landmark, title: t('travaux.title'), desc: t('travaux.desc'), amount: t('travaux.amount') },
+    {
+      id: 'conso',
+      icon: User,
+      defaultAmount: 15000,
+      defaultMonths: 48,
+      title: t('items.0.title'),
+      desc: t('items.0.desc'),
+      amount: t('items.0.amount'),
+    },
+    {
+      id: 'immo',
+      icon: Home,
+      defaultAmount: 75000,
+      defaultMonths: 120,
+      title: t('items.1.title'),
+      desc: t('items.1.desc'),
+      amount: t('items.1.amount'),
+    },
+    {
+      id: 'travaux',
+      icon: Landmark,
+      defaultAmount: 35000,
+      defaultMonths: 60,
+      title: t('items.2.title'),
+      desc: t('items.2.desc'),
+      amount: t('items.2.amount'),
+    },
   ];
 
   return (
-    <section id="loans" className="py-24 bg-bg">
-      <div className="max-w-7xl mx-auto px-6">
+    <section id="loans" className="py-16 sm:py-24 bg-bg">
+      <div className="max-w-6xl mx-auto px-4 sm:px-6">
         <Reveal>
-          <div className="text-center max-w-2xl mx-auto mb-16">
-            <h2 className="text-3xl md:text-5xl font-black mb-6">{t('title')}</h2>
-            <p className="text-xl text-ink2">{t('subtitle')}</p>
+          <div className="max-w-2xl mb-12">
+            <span className="text-xs font-semibold uppercase tracking-wider text-brand">
+              {t('eyebrow')}
+            </span>
+            <h2 className="text-2xl sm:text-4xl font-bold text-ink mt-2 mb-4">
+              {t('title')}
+            </h2>
+            <p className="text-base sm:text-lg text-ink2 leading-relaxed">
+              {t('subtitle')}
+            </p>
           </div>
         </Reveal>
-        
-        <div className="grid md:grid-cols-3 gap-8">
+
+        <div className="grid md:grid-cols-3 gap-6">
           {offers.map((offer, i) => (
-            <Reveal key={offer.id} delay={i * 100}>
-              <Card hoverEffect className="p-8 h-full flex flex-col cursor-pointer group relative overflow-hidden transition-all duration-300 border-transparent hover:border-brand/20">
-                <div className="absolute inset-0 bg-gradient-to-br from-brand/0 to-brand/5 opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
-                <div className="relative z-10">
-                  <div className="w-16 h-16 rounded-2xl bg-brand/10 text-brand flex items-center justify-center mb-8 group-hover:scale-110 group-hover:bg-brand group-hover:text-white transition-all duration-300">
-                    <offer.icon className="w-8 h-8" />
+            <Reveal key={offer.id} delay={i * 80}>
+              <Card
+                hoverEffect
+                className="p-7 h-full flex flex-col justify-between"
+              >
+                <div>
+                  <div className="w-11 h-11 rounded-lg bg-brand-light text-brand flex items-center justify-center mb-6">
+                    <offer.icon className="w-5 h-5" />
                   </div>
-                  <h3 className="text-2xl font-bold mb-4 text-ink group-hover:text-brand transition-colors">{offer.title}</h3>
-                  <p className="text-ink2 mb-8 flex-grow">{offer.desc}</p>
-                  <div className="pt-6 border-t border-gray-100">
-                    <div className="text-sm text-ink2 mb-1">{t('upTo')}</div>
-                    <div className="text-2xl font-bold text-ink">{offer.amount}</div>
+                  <h3 className="text-xl font-bold text-ink mb-2.5">{offer.title}</h3>
+                  <p className="text-sm sm:text-base text-ink2 leading-relaxed mb-8">
+                    {offer.desc}
+                  </p>
+                </div>
+
+                <div className="pt-5 border-t border-line flex items-end justify-between gap-4">
+                  <div>
+                    <div className="text-xs text-ink2 mb-0.5">{t('upTo')}</div>
+                    <div className="text-xl font-bold text-ink tabular-nums">
+                      {offer.amount}
+                    </div>
                   </div>
+                  <button
+                    type="button"
+                    onClick={() =>
+                      applySelection(offer.defaultAmount, offer.defaultMonths, offer.title)
+                    }
+                    className="inline-flex items-center gap-1 text-sm font-semibold text-brand hover:text-brand-dark transition-colors"
+                  >
+                    <span>{t('selectOffer')}</span>
+                    <ArrowUpRight className="w-4 h-4" />
+                  </button>
                 </div>
               </Card>
             </Reveal>

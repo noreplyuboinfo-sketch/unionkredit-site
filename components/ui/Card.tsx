@@ -1,8 +1,8 @@
-import * as React from "react"
-import { cn } from "@/lib/utils"
+import * as React from 'react';
+import { cn } from '@/lib/utils';
 
 export interface CardProps extends React.HTMLAttributes<HTMLDivElement> {
-  hoverEffect?: boolean
+  hoverEffect?: boolean;
 }
 
 const Card = React.forwardRef<HTMLDivElement, CardProps>(
@@ -10,14 +10,14 @@ const Card = React.forwardRef<HTMLDivElement, CardProps>(
     <div
       ref={ref}
       className={cn(
-        "rounded-card bg-surface shadow-card border border-gray-100",
-        hoverEffect && "transition-shadow duration-300 hover:shadow-cardHover",
+        'rounded-card bg-surface border border-line shadow-card',
+        hoverEffect && 'transition-all duration-200 hover:shadow-cardHover hover:border-slate-300',
         className
       )}
       {...props}
     />
   )
-)
-Card.displayName = "Card"
+);
+Card.displayName = 'Card';
 
-export { Card }
+export { Card };

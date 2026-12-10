@@ -1,257 +1,190 @@
 {
+  "metadata": {
+    "title": "Union-Kredit | Direkte Privatkredite in Deutschland",
+    "description": "Transparente Privatkredite zwischen Privatpersonen mit festem Zinssatz von 2,00 %. Kostenlose Berechnung und persönliche Anfrage online."
+  },
   "header": {
-    "loans": "Unsere Finanzierungen",
-    "howItWorks": "Wie es funktioniert",
-    "reviews": "Bewertungen",
-    "cta": "Beantragen",
-    "slogan": "EINFACH. INTELLIGENT. SICHER."
+    "loans": "Finanzierungen",
+    "howItWorks": "Ablauf",
+    "faq": "Fragen",
+    "contact": "Kontakt",
+    "cta": "Anfrage senden",
+    "slogan": "KLAR. DIREKT. VERLÄSSLICH."
   },
   "hero": {
-    "badge": "Fester Zinssatz Garantiert 2%",
-    "title": "Professionelle Finanzierungen <highlight>schnell und einfach.</highlight>",
-    "subtitle": "Finanzieren Sie Ihre Projekte mit einem unschlagbaren festen Zinssatz. Kostenlose Online-Simulation, sofortige vorläufige Antwort.",
-    "ctaPrimary": "Loslegen",
-    "ctaSecondary": "Wie es funktioniert",
-    "feature1": "Keine versteckten Gebühren",
-    "feature2": "Antwort in 24h"
+    "badge": "Privatfinanzierung · Fester Zinssatz 2,00 % p. a.",
+    "title": "Privatkredite ohne Umwege, <highlight>klar und verlässlich.</highlight>",
+    "subtitle": "Union-Kredit verbindet private Kreditnehmer mit transparenten Finanzierungslösungen in Deutschland – zu einem festen Zinssatz von 2,00 %, ohne versteckte Gebühren.",
+    "ctaPrimary": "Anfrage stellen",
+    "ctaSecondary": "So funktioniert es",
+    "trust1": "Fester Zinssatz ab 2,00 %",
+    "trust2": "Antwort innerhalb von 24 Stunden",
+    "trust3": "100 % unverbindliche Prüfung"
   },
   "simulator": {
-    "title": "Finanzierung simulieren",
-    "amountLabel": "Wunschbetrag",
+    "eyebrow": "Kreditrechner",
+    "title": "Konditionen berechnen",
+    "amountLabel": "Gewünschter Betrag",
     "durationLabel": "Laufzeit",
     "months": "Monate",
-    "monthlyPayment": "Geschätzte monatliche Rate",
-    "taeg": "Fester effektiver Jahreszins:",
-    "totalCost": "Gesamtkosten des Finanzierungs",
-    "cta": "Mit diesen Konditionen beantragen"
+    "monthlyPayment": "Geschätzte Monatsrate",
+    "taeg": "Fester Effektivzins",
+    "totalCost": "Zinskosten gesamt",
+    "note": "Unverbindliche Modellrechnung ohne Abschlussgebühren.",
+    "cta": "Mit diesen Werten anfragen"
   },
-  "problem": {
-    "title": "Warum Union-Finanzierung?",
+  "trustBar": {
     "items": [
       {
-        "title": "Schnell",
-        "desc": "Erhalten Sie das Geld innerhalb von 48h nach endgültiger Annahme."
+        "value": "2,00 %",
+        "label": "Fester Jahreszins"
       },
       {
-        "title": "100% Online",
-        "desc": "Kein endloser Papierkram."
+        "value": "24 Std.",
+        "label": "Erste Rückmeldung"
       },
       {
-        "title": "Transparent",
-        "desc": "Fester Zinssatz von 2%, keine Überraschungen."
+        "value": "0 €",
+        "label": "Vorkosten oder versteckte Gebühren"
+      },
+      {
+        "value": "DSGVO",
+        "label": "Verschlüsselte Datenverarbeitung"
       }
     ]
   },
   "offers": {
-    "title": "Ein Finanzierung für jeden Bedarf",
-    "subtitle": "Entdecken Sie unsere Angebote.",
-    "upTo": "Bis zu",
-    "conso": {
-      "title": "Privatfinanzierung",
-      "desc": "Für alle Ihre Projekte.",
-      "amount": "50.000 €"
-    },
-    "immo": {
-      "title": "Immobilienfinanzierung",
-      "desc": "Kaufen Sie Ihr Traumhaus.",
-      "amount": "1.000.000 €"
-    },
-    "travaux": {
-      "title": "Renovierungsfinanzierung",
-      "desc": "Renovieren Sie Ihr Zuhause.",
-      "amount": "100.000 €"
-    }
-  },
-  "features": {
-    "title": "Die Vorteile",
-    "subtitle": "Entwickelt, um Ihr Leben zu vereinfachen.",
+    "eyebrow": "Finanzierungsrahmen",
+    "title": "Klare Lösungen für Ihr Vorhaben",
+    "subtitle": "Ob persönliches Projekt, Immobilienfinanzierung oder Modernisierung – feste Konditionen über die gesamte Laufzeit.",
+    "upTo": "Finanzierungsrahmen bis",
+    "selectOffer": "Betrag anfragen",
     "items": [
       {
-        "title": "Sofortige Antwort",
-        "desc": "Zustimmung in 3 Minuten."
+        "id": "conso",
+        "title": "Privatkredit",
+        "desc": "Flexible Finanzierung für persönliche Anschaffungen, Umschuldungen oder unerwartete Ausgaben.",
+        "amount": "50.000 €"
       },
       {
-        "title": "Fester Zinssatz 2%",
-        "desc": "Der beste auf dem Markt."
+        "id": "immo",
+        "title": "Immobilienfinanzierung",
+        "desc": "Planbare Finanzierung für den Kauf, Bau oder die langfristige Absicherung Ihrer Immobilie.",
+        "amount": "1.000.000 €"
       },
       {
-        "title": "Maximale Sicherheit",
-        "desc": "Verschlüsselte Daten in Europa."
-      },
-      {
-        "title": "Kundensupport",
-        "desc": "6 Tage die Woche verfügbar."
+        "id": "travaux",
+        "title": "Modernisierung & Projekt",
+        "desc": "Gezielte Mittel für Renovierung, energetische Sanierung oder die Umsetzung beruflicher Pläne.",
+        "amount": "100.000 €"
       }
     ]
   },
   "howItWorks": {
-    "title": "Wie es funktioniert?",
+    "eyebrow": "Transparenter Ablauf",
+    "title": "In drei ruhigen Schritten zu Ihrem Angebot",
+    "subtitle": "Keine unübersichtlichen Formulare, keine automatischen Verpflichtungen. Jede Anfrage wird persönlich geprüft.",
     "items": [
       {
-        "title": "Simulieren",
-        "desc": "Nutzen Sie unseren Rechner."
+        "title": "Wunschbetrag und Laufzeit wählen",
+        "desc": "Nutzen Sie den Rechner, um Ihren monatlichen Spielraum realistisch einzuschätzen. Die Werte werden direkt in das Kontaktformular übernommen."
       },
       {
-        "title": "Formular ausfüllen",
-        "desc": "Füllen Sie das Online-Formular aus."
+        "title": "Kontaktformular ausfüllen",
+        "desc": "Übermitteln Sie Ihre Kontaktdaten und kurz den Verwendungszweck. Im ersten Schritt werden noch keine sensiblen Dokumente benötigt."
       },
       {
-        "title": "Geld erhalten",
-        "desc": "Erhalten Sie das Geld."
+        "title": "Persönliche Prüfung & Rückmeldung",
+        "desc": "Unser Team prüft Ihre Anfrage innerhalb von 24 Stunden und meldet sich per E-Mail oder telefonisch mit den weiteren Schritten."
       }
     ]
   },
   "form": {
-    "title": "Vorläufiger Antrag",
-    "subtitle": "Dauert nur wenige Sekunden.",
+    "eyebrow": "Kontakt & Voranfrage",
+    "title": "Unverbindlich Kontakt aufnehmen",
+    "subtitle": "Hinterlassen Sie Ihre Eckdaten – wir melden uns diskret und persönlich innerhalb von 24 Stunden.",
+    "trustPoints": [
+      "Kostenlose und unverbindliche Ersteinschätzung",
+      "Persönliche Bearbeitung ohne automatische Absagen",
+      "Vertrauliche Übertragung gemäß europäischen Datenschutzstandards"
+    ],
     "fields": {
       "firstName": "Vorname",
       "lastName": "Nachname",
-      "email": "E-Mail",
-      "phone": "Telefon",
-      "amount": "Betrag",
-      "months": "Monate"
+      "email": "E-Mail-Adresse",
+      "phone": "Telefonnummer",
+      "amount": "Wunschbetrag",
+      "months": "Laufzeit (Monate)",
+      "purpose": "Kurzbeschreibung Ihres Vorhabens (optional)",
+      "purposePlaceholder": "z. B. Umschuldung, Renovierung, privates Projekt..."
     },
     "errors": {
-      "required": "Erforderlich",
-      "email": "Ungültige E-Mail",
-      "phone": "Ungültige Telefonnummer"
+      "required": "Bitte füllen Sie dieses Pflichtfeld aus.",
+      "email": "Bitte geben Sie eine gültige E-Mail-Adresse ein.",
+      "phone": "Bitte geben Sie eine gültige Telefonnummer ein.",
+      "amountRange": "Betrag zwischen 3.000 € und 100.000 €.",
+      "monthsRange": "Laufzeit zwischen 6 und 120 Monaten.",
+      "submitFailed": "Der Versand ist aktuell nicht möglich. Bitte versuchen Sie es erneut oder schreiben Sie direkt an info@unionkredit.pro."
     },
-    "submit": "Antrag senden",
-    "secureInfo": "Sichere Informationen.",
+    "submit": "Anfrage unverbindlich senden",
+    "submitting": "Anfrage wird gesendet...",
+    "secureInfo": "Ihre Angaben werden verschlüsselt übertragen und ausschließlich zur Bearbeitung Ihrer Anfrage verwendet.",
     "success": {
-      "title": "Gesendet!",
-      "desc": "Wir kontaktieren Sie in 24h."
+      "title": "Vielen Dank für Ihre Anfrage",
+      "desc": "Ihre Nachricht ist sicher bei uns eingegangen. Ein Berater von Union-Kredit setzt sich innerhalb von 24 Stunden mit Ihnen in Verbindung.",
+      "newRequest": "Neue Anfrage senden"
     }
   },
-  "testimonials": {
-    "title": "Was unsere Kunden sagen",
-    "items": [
-      {
-        "name": "Sophie M.",
-        "role": "Unternehmerin",
-        "text": "Schnell und 2%."
-      },
-      {
-        "name": "Marc D.",
-        "role": "Privatperson",
-        "text": "Keine Überraschungen."
-      },
-      {
-        "name": "Julia R.",
-        "role": "Investorin",
-        "text": "Top Service."
-      },
-      {
-        "name": "Antoine L.",
-        "role": "Handwerker",
-        "text": "Verstehen die Realität."
-      },
-      {
-        "name": "Marie C.",
-        "role": "Kauffrau",
-        "text": "Konnte schnell renovieren."
-      },
-      {
-        "name": "Lucas B.",
-        "role": "Freelancer",
-        "text": "Einfach und effizient."
-      },
-      {
-        "name": "Carlos S.",
-        "role": "Architekt",
-        "text": "Die beste Wahl für meine Projekte."
-      },
-      {
-        "name": "Elena F.",
-        "role": "Ärztin",
-        "text": "Sehr schnelle Genehmigung."
-      },
-      {
-        "name": "David G.",
-        "role": "Ingenieur",
-        "text": "Volle Transparenz von Anfang an."
-      },
-      {
-        "name": "Ana P.",
-        "role": "Designerin",
-        "text": "Der Simulator ist exzellent."
-      }
-    ]
-  },
-  "stats": {
-    "items": [
-      {
-        "value": "2%",
-        "label": "Fester Zins"
-      },
-      {
-        "value": "24h",
-        "label": "Antwortzeit"
-      },
-      {
-        "value": "100%",
-        "label": "Online"
-      },
-      {
-        "value": "8000+",
-        "label": "Zufriedene Kunden"
-      }
-    ]
-  },
   "faq": {
-    "title": "Häufige Fragen",
-    "subtitle": "Alles, was Sie wissen müssen.",
+    "eyebrow": "Häufige Fragen",
+    "title": "Klare Antworten vorab",
+    "subtitle": "Alles Wesentliche zu Konditionen, Unterlagen und Bearbeitungszeiten.",
     "items": [
       {
-        "q": "Dokumente?",
-        "a": "Vorerst keine."
+        "q": "Welche Unterlagen muss ich bei der ersten Anfrage einreichen?",
+        "a": "Für die Kontaktaufnahme und Erstprüfung sind noch keine Dokumente nötig. Erst wenn Sie nach unserem Gespräch ein konkretes Angebot wünschen, fordern wir die üblichen Nachweise an."
       },
       {
-        "q": "Vorzeitige Rückzahlung?",
-        "a": "Ja, ohne Strafe."
+        "q": "Ist die Anfrage über das Formular verbindlich?",
+        "a": "Nein. Ihre Berechnung und Kontaktanfrage sind vollständig kostenlos und unverbindlich. Ein Vertrag kommt erst nach schriftlicher Unterzeichnung des finalen Angebots zustande."
       },
       {
-        "q": "Garantierter Zins?",
-        "a": "Ja, 2%."
+        "q": "Bleibt der Zinssatz von 2,00 % über die gesamte Laufzeit fest?",
+        "a": "Ja. Die vereinbarten Konditionen gelten fest für die gesamte Laufzeit, sodass Ihre monatliche Rate jederzeit exakt planbar bleibt."
       },
       {
-        "q": "Überweisungsdauer?",
-        "a": "48 bis 72h."
+        "q": "Ist eine vorzeitige Rückzahlung möglich?",
+        "a": "Ja, Sondertilgungen oder eine vollständige vorzeitige Ablösung sind nach Absprache ohne zusätzliche Vorfälligkeitsgebühren möglich."
       },
       {
-        "q": "Verbindlich?",
-        "a": "Nein."
+        "q": "Wie lange dauert es bis zur Auszahlung?",
+        "a": "Nach Eingang der ersten Anfrage melden wir uns binnen 24 Stunden. Nach vollständiger Prüfung und Unterzeichnung erfolgt die Überweisung in der Regel innerhalb von 48 bis 72 Stunden."
       }
     ]
-  },
-  "ctaFinal": {
-    "title": "Bereit für Ihre Zukunft?",
-    "subtitle": "Schließen Sie sich an.",
-    "cta": "Jetzt beantragen"
   },
   "footer": {
-    "about": "Union-Finanzierung erfindet Finanzierungen neu.",
+    "about": "Union-Kredit steht für diskrete, direkte Privatfinanzierung mit transparenten Konditionen in Deutschland, der Schweiz und den Niederlanden.",
     "links": {
       "title": "Navigation",
       "loans": "Finanzierungen",
-      "howItWorks": "Wie es funktioniert",
-      "reviews": "Bewertungen"
+      "howItWorks": "Ablauf",
+      "faq": "Häufige Fragen",
+      "contact": "Kontaktformular"
     },
     "legal": {
       "title": "Rechtliches",
       "privacy": "Datenschutz",
-      "terms": "AGB"
+      "terms": "Rechtliche Hinweise"
     },
+    "contactTitle": "Direkter Kontakt",
     "copyright": "Alle Rechte vorbehalten.",
-    "responsible": "Ein Finanzierung verpflichtet Sie und muss zurückgezahlt werden. Prüfen Sie Ihre Rückzahlungsfähigkeit, bevor Sie sich verpflichten.",
-    "contact": "Kontakt"
+    "responsible": "Hinweis: Ein Kredit verpflichtet zur Rückzahlung. Prüfen Sie Ihre finanzielle Leistungsfähigkeit sorgfältig vor Vertragsabschluss."
   },
   "legal": {
     "privacyTitle": "Datenschutzerklärung",
-    "privacyBody": "Bei Finanzierung Union ist es uns wichtig, dass Sie die Wahl und Kontrolle darüber haben, wie wir Ihre personenbezogenen Daten verarbeiten. Unser spezialisiertes juristisches Datenschutzteam prüft alle unsere Produkte im Detail. Datenschutz ist daher ein integraler Bestandteil davon.",
+    "privacyBody": "Union-Kredit verarbeitet Ihre personenbezogenen Daten vertraulich und ausschließlich zweckgebunden zur Prüfung und Beantwortung Ihrer Finanzierungsanfrage gemäß DSGVO. Eine Weitergabe an unbeteiligte Dritte erfolgt nicht. Sie können jederzeit Auskunft oder Löschung Ihrer Daten unter info@unionkredit.pro anfordern.",
     "termsTitle": "Rechtliche Hinweise",
-    "termsBody": "Union-Finanzierung bietet Online-Finanzierunglösungen mit festem Zinssatz an. Anträge werden seriös bearbeitet, Daten geschützt und klare Bedingungen geschaffen.",
+    "termsBody": "Die dargestellten Berechnungen auf unionkredit.pro dienen der unverbindlichen Orientierung. Individuelle Finanzierungsangebote zwischen privaten Parteien erfolgen vorbehaltlich einer positiven Bonitäts- und Identitätsprüfung sowie schriftlicher Vereinbarung.",
     "close": "Schließen"
   }
 }

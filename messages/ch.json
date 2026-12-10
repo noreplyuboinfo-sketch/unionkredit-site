@@ -1,0 +1,190 @@
+{
+  "metadata": {
+    "title": "Union-Kredit Schweiz | Direkte Privatkredite in CHF",
+    "description": "Transparente Privatfinanzierung zwischen Privatpersonen in der Schweiz mit festem Zinssatz von 2,00 %. Unverbindliche Berechnung in CHF und persönliche Kontaktaufnahme."
+  },
+  "header": {
+    "loans": "Finanzierungen",
+    "howItWorks": "Ablauf",
+    "faq": "Fragen",
+    "contact": "Kontakt",
+    "cta": "Anfrage senden",
+    "slogan": "KLAR. DIREKT. VERLÄSSLICH."
+  },
+  "hero": {
+    "badge": "Schweiz (CHF) · Fester Zinssatz 2,00 % p. a.",
+    "title": "Privatkredite in der Schweiz, <highlight>klar und verlässlich.</highlight>",
+    "subtitle": "Union-Kredit begleitet private Kreditnehmer in der Schweiz mit diskreten und planbaren Finanzierungslösungen in CHF – zu einem festen Zinssatz von 2,00 %, ohne versteckte Gebühren.",
+    "ctaPrimary": "Anfrage stellen",
+    "ctaSecondary": "So funktioniert es",
+    "trust1": "Fester Zinssatz 2,00 % in CHF",
+    "trust2": "Antwort innerhalb von 24 Stunden",
+    "trust3": "100 % unverbindliche Prüfung"
+  },
+  "simulator": {
+    "eyebrow": "Kreditrechner (CHF)",
+    "title": "Konditionen berechnen",
+    "amountLabel": "Gewünschter Betrag",
+    "durationLabel": "Laufzeit",
+    "months": "Monate",
+    "monthlyPayment": "Geschätzte Monatsrate",
+    "taeg": "Fester Effektivzins",
+    "totalCost": "Zinskosten gesamt",
+    "note": "Unverbindliche Modellrechnung in Schweizer Franken (CHF).",
+    "cta": "Mit diesen Werten anfragen"
+  },
+  "trustBar": {
+    "items": [
+      {
+        "value": "2,00 %",
+        "label": "Fester Jahreszins"
+      },
+      {
+        "value": "24 Std.",
+        "label": "Erste Rückmeldung"
+      },
+      {
+        "value": "CHF 0",
+        "label": "Vorkosten oder versteckte Gebühren"
+      },
+      {
+        "value": "Diskret",
+        "label": "Persönliche Prüfung nach Schweizer Standard"
+      }
+    ]
+  },
+  "offers": {
+    "eyebrow": "Finanzierungsrahmen",
+    "title": "Klare Lösungen für Ihr Vorhaben",
+    "subtitle": "Ob privates Projekt, Wohneigentum oder Renovation – transparente Bedingungen und feste Raten in CHF.",
+    "upTo": "Finanzierungsrahmen bis",
+    "selectOffer": "Betrag anfragen",
+    "items": [
+      {
+        "id": "conso",
+        "title": "Privatkredit",
+        "desc": "Flexible Finanzierung für persönliche Vorhaben, Ablösung bestehender Verbindlichkeiten oder kurzfristigen Spielraum.",
+        "amount": "CHF 50'000"
+      },
+      {
+        "id": "immo",
+        "title": "Wohnfinanzierung",
+        "desc": "Langfristige Unterstützung für Immobilienprojekte, Eigenheim oder ergänzende Liegenschaftsvorhaben.",
+        "amount": "CHF 1'000'000"
+      },
+      {
+        "id": "travaux",
+        "title": "Renovation & Projekt",
+        "desc": "Gezielte Mittel für Umbau, Sanierung oder individuelle Investitionen mit fester Laufzeit.",
+        "amount": "CHF 100'000"
+      }
+    ]
+  },
+  "howItWorks": {
+    "eyebrow": "Transparenter Ablauf",
+    "title": "In drei ruhigen Schritten zu Ihrem Angebot",
+    "subtitle": "Keine unübersichtlichen Formulare, keine automatischen Verpflichtungen. Jede Anfrage wird persönlich geprüft.",
+    "items": [
+      {
+        "title": "Wunschbetrag und Laufzeit wählen",
+        "desc": "Berechnen Sie Ihre monatliche Rate direkt in CHF. Ihre gewählten Eckdaten werden automatisch in das Anfrageformular übernommen."
+      },
+      {
+        "title": "Kontaktformular ausfüllen",
+        "desc": "Senden Sie uns Ihre Kontaktdaten und eine kurze Beschreibung Ihres Anliegens. Für die Erstprüfung benötigen wir noch keine Belege."
+      },
+      {
+        "title": "Persönliche Prüfung & Rückmeldung",
+        "desc": "Unser Team meldet sich innerhalb von 24 Stunden diskret per E-Mail oder telefonisch mit einer Einschätzung und den nächsten Schritten."
+      }
+    ]
+  },
+  "form": {
+    "eyebrow": "Kontakt & Voranfrage",
+    "title": "Unverbindlich Kontakt aufnehmen",
+    "subtitle": "Hinterlassen Sie Ihre Eckdaten in CHF – wir melden uns diskret und persönlich innerhalb von 24 Stunden.",
+    "trustPoints": [
+      "Kostenlose und unverbindliche Ersteinschätzung in CHF",
+      "Persönliche Bearbeitung ohne automatisierte Absagen",
+      "Streng vertrauliche Behandlung Ihrer Angaben"
+    ],
+    "fields": {
+      "firstName": "Vorname",
+      "lastName": "Nachname",
+      "email": "E-Mail-Adresse",
+      "phone": "Telefonnummer",
+      "amount": "Wunschbetrag",
+      "months": "Laufzeit (Monate)",
+      "purpose": "Kurzbeschreibung Ihres Vorhabens (optional)",
+      "purposePlaceholder": "z. B. Ablösung, Renovation, privates Projekt..."
+    },
+    "errors": {
+      "required": "Bitte füllen Sie dieses Pflichtfeld aus.",
+      "email": "Bitte geben Sie eine gültige E-Mail-Adresse ein.",
+      "phone": "Bitte geben Sie eine gültige Telefonnummer ein.",
+      "amountRange": "Betrag zwischen CHF 3'000 und CHF 100'000.",
+      "monthsRange": "Laufzeit zwischen 6 und 120 Monaten.",
+      "submitFailed": "Der Versand ist aktuell nicht möglich. Bitte versuchen Sie es erneut oder schreiben Sie direkt an info@unionkredit.pro."
+    },
+    "submit": "Anfrage unverbindlich senden",
+    "submitting": "Anfrage wird gesendet...",
+    "secureInfo": "Ihre Angaben werden verschlüsselt übertragen und ausschliesslich zur Bearbeitung Ihrer Anfrage verwendet.",
+    "success": {
+      "title": "Vielen Dank für Ihre Anfrage",
+      "desc": "Ihre Nachricht ist sicher bei uns eingegangen. Ein Berater von Union-Kredit setzt sich innerhalb von 24 Stunden mit Ihnen in Verbindung.",
+      "newRequest": "Neue Anfrage senden"
+    }
+  },
+  "faq": {
+    "eyebrow": "Häufige Fragen",
+    "title": "Klare Antworten vorab",
+    "subtitle": "Alles Wesentliche zu Konditionen in CHF, Unterlagen und Bearbeitungszeiten.",
+    "items": [
+      {
+        "q": "Welche Unterlagen muss ich bei der ersten Anfrage einreichen?",
+        "a": "Für die Kontaktaufnahme und Erstprüfung sind noch keine Dokumente nötig. Erst wenn Sie nach unserem Gespräch ein konkretes Angebot wünschen, fordern wir die üblichen Nachweise an."
+      },
+      {
+        "q": "Ist die Anfrage über das Formular verbindlich?",
+        "a": "Nein. Ihre Berechnung und Kontaktanfrage sind vollständig kostenlos und unverbindlich. Ein Vertrag kommt erst nach schriftlicher Unterzeichnung des finalen Angebots zustande."
+      },
+      {
+        "q": "Bleibt der Zinssatz von 2,00 % über die gesamte Laufzeit fest?",
+        "a": "Ja. Die vereinbarten Konditionen gelten fest für die gesamte Laufzeit, sodass Ihre monatliche Rate in CHF jederzeit exakt planbar bleibt."
+      },
+      {
+        "q": "Ist eine vorzeitige Rückzahlung möglich?",
+        "a": "Ja, vorzeitige Teil- oder Gesamtrückzahlungen sind nach Absprache ohne zusätzliche Gebühren möglich."
+      },
+      {
+        "q": "Wie lange dauert es bis zur Auszahlung?",
+        "a": "Nach Eingang der ersten Anfrage melden wir uns innert 24 Stunden. Nach vollständiger Prüfung und Unterzeichnung erfolgt die Überweisung in der Regel innerhalb von 48 bis 72 Stunden."
+      }
+    ]
+  },
+  "footer": {
+    "about": "Union-Kredit steht für diskrete, direkte Privatfinanzierung mit transparenten Konditionen in der Schweiz, Deutschland und den Niederlanden.",
+    "links": {
+      "title": "Navigation",
+      "loans": "Finanzierungen",
+      "howItWorks": "Ablauf",
+      "faq": "Häufige Fragen",
+      "contact": "Kontaktformular"
+    },
+    "legal": {
+      "title": "Rechtliches",
+      "privacy": "Datenschutz",
+      "terms": "Rechtliche Hinweise"
+    },
+    "contactTitle": "Direkter Kontakt",
+    "copyright": "Alle Rechte vorbehalten.",
+    "responsible": "Hinweis: Die Kreditvergabe ist verboten, falls sie zur Überschuldung führt. Prüfen Sie Ihre Rückzahlungsfähigkeit sorgfältig."
+  },
+  "legal": {
+    "privacyTitle": "Datenschutzerklärung",
+    "privacyBody": "Union-Kredit verarbeitet Ihre Personendaten vertraulich und ausschliesslich zweckgebunden zur Prüfung und Beantwortung Ihrer Finanzierungsanfrage gemäss geltendem Datenschutzrecht. Eine Weitergabe an unbeteiligte Dritte erfolgt nicht. Auskunfts- oder Löschungsbegehren können Sie jederzeit an info@unionkredit.pro richten.",
+    "termsTitle": "Rechtliche Hinweise",
+    "termsBody": "Die dargestellten Berechnungen auf unionkredit.pro dienen der unverbindlichen Orientierung in CHF. Individuelle Finanzierungsvereinbarungen zwischen privaten Parteien erfolgen vorbehaltlich einer positiven Bonitäts- und Identitätsprüfung sowie schriftlicher Bestätigung.",
+    "close": "Schliessen"
+  }
+}

@@ -1,257 +1,190 @@
 {
+  "metadata": {
+    "title": "Union-Kredit Nederland | Directe particuliere leningen",
+    "description": "Transparante leningen tussen particulieren in Nederland tegen een vaste rente van 2,00 %. Gratis online berekening en persoonlijk contact."
+  },
   "header": {
-    "loans": "Onze Leningen",
-    "howItWorks": "Hoe het werkt",
-    "reviews": "Beoordelingen",
+    "loans": "Leningen",
+    "howItWorks": "Werkwijze",
+    "faq": "Vragen",
+    "contact": "Contact",
     "cta": "Aanvragen",
-    "slogan": "EENVOUDIG. INTELLIGENT. VEILIG."
+    "slogan": "HELDER. DIRECT. BETROUWBAAR."
   },
   "hero": {
-    "badge": "Vaste Rente Gegarandeerd 2%",
-    "title": "Professionele leningen <highlight>snel en eenvoudig.</highlight>",
-    "subtitle": "Financier uw projecten met een onverslaanbare vaste rente. Gratis online simulatie, onmiddellijk voorlopig antwoord.",
-    "ctaPrimary": "Beginnen",
+    "badge": "Particuliere financiering · Vaste rente 2,00 % per jaar",
+    "title": "Particuliere leningen zonder omwegen, <highlight>helder en betrouwbaar.</highlight>",
+    "subtitle": "Union-Kredit biedt particuliere kredietnemers in Nederland directe, overzichtelijke financiering tegen een vaste rente van 2,00 %, zonder verborgen kosten.",
+    "ctaPrimary": "Contact opnemen",
     "ctaSecondary": "Hoe het werkt",
-    "feature1": "Geen verborgen kosten",
-    "feature2": "Antwoord in 24u"
+    "trust1": "Vaste rente van 2,00 %",
+    "trust2": "Reactie binnen 24 uur",
+    "trust3": "100 % vrijblijvende beoordeling"
   },
   "simulator": {
-    "title": "Simuleer uw lening",
+    "eyebrow": "Leensimulator",
+    "title": "Bereken uw maandlasten",
     "amountLabel": "Gewenst bedrag",
     "durationLabel": "Looptijd",
     "months": "maanden",
-    "monthlyPayment": "Geschatte maandelijkse aflossing",
-    "taeg": "Vaste JKP:",
-    "totalCost": "Totale kredietkosten",
-    "cta": "Aanvragen met deze voorwaarden"
+    "monthlyPayment": "Geschatte maandtermijn",
+    "taeg": "Vaste JKP",
+    "totalCost": "Totale rentekosten",
+    "note": "Vrijblijvende indicatieve berekening zonder afsluitkosten.",
+    "cta": "Aanvragen met deze gegevens"
   },
-  "problem": {
-    "title": "Waarom Union-Kredit?",
+  "trustBar": {
     "items": [
       {
-        "title": "Snel",
-        "desc": "Ontvang het geld binnen 48u na definitieve acceptatie."
+        "value": "2,00 %",
+        "label": "Vaste jaarrente"
       },
       {
-        "title": "100% Online",
-        "desc": "Geen eindeloos papierwerk."
+        "value": "24 uur",
+        "label": "Eerste reactie"
       },
       {
-        "title": "Transparant",
-        "desc": "Vaste rente van 2%, geen verrassingen."
+        "value": "€ 0",
+        "label": "Vooruitbetaalde of verborgen kosten"
+      },
+      {
+        "value": "AVG",
+        "label": "Versleutelde gegevensverwerking"
       }
     ]
   },
   "offers": {
-    "title": "Een lening voor elke behoefte",
-    "subtitle": "Ontdek onze aanbiedingen.",
-    "upTo": "Tot",
-    "conso": {
-      "title": "Persoonlijke Lening",
-      "desc": "Voor uw projecten.",
-      "amount": "€ 50.000"
-    },
-    "immo": {
-      "title": "Hypothecaire Lening",
-      "desc": "Koop uw droomhuis.",
-      "amount": "€ 1.000.000"
-    },
-    "travaux": {
-      "title": "Renovatielening",
-      "desc": "Renoveer uw huis.",
-      "amount": "€ 100.000"
-    }
-  },
-  "features": {
-    "title": "De voordelen",
-    "subtitle": "Ontworpen om uw leven te vereenvoudigen.",
+    "eyebrow": "Financieringsmogelijkheden",
+    "title": "Duidelijke oplossingen voor uw project",
+    "subtitle": "Of het nu gaat om een persoonlijk project, woningfinanciering of verbouwing – vaste voorwaarden gedurende de hele looptijd.",
+    "upTo": "Financiering mogelijk tot",
+    "selectOffer": "Bedrag aanvragen",
     "items": [
       {
-        "title": "Onmiddellijk antwoord",
-        "desc": "Akkoord in 3 minuten."
+        "id": "conso",
+        "title": "Persoonlijke lening",
+        "desc": "Overzichtelijke financiering voor persoonlijke projecten, herfinanciering of extra financiële ruimte.",
+        "amount": "€ 50.000"
       },
       {
-        "title": "Vaste rente 2%",
-        "desc": "De beste op de markt."
+        "id": "immo",
+        "title": "Woningfinanciering",
+        "desc": "Planbare ondersteuning voor de aankoop, verbouwing of langdurige financiering van uw woning.",
+        "amount": "€ 1.000.000"
       },
       {
-        "title": "Maximale veiligheid",
-        "desc": "Gegevens gecodeerd in Europa."
-      },
-      {
-        "title": "Toegewijde ondersteuning",
-        "desc": "Adviseurs 6 dagen per week beschikbaar."
+        "id": "travaux",
+        "title": "Renovatie & project",
+        "desc": "Gericht kapitaal voor verduurzaming, renovatie of de realisatie van een persoonlijk initiatief.",
+        "amount": "€ 100.000"
       }
     ]
   },
   "howItWorks": {
-    "title": "Hoe werkt het?",
+    "eyebrow": "Transparant proces",
+    "title": "In drie rustige stappen naar uw voorstel",
+    "subtitle": "Geen ingewikkelde procedures en geen automatische verplichtingen. Elke aanvraag wordt persoonlijk beoordeeld.",
     "items": [
       {
-        "title": "Simuleer",
-        "desc": "Gebruik onze rekenmachine."
+        "title": "Kies uw gewenste bedrag en looptijd",
+        "desc": "Gebruik de simulator om een passend maandbedrag te bepalen. Uw keuzes worden automatisch meegenomen in het contactformulier."
       },
       {
-        "title": "Vul het formulier in",
-        "desc": "Vul in."
+        "title": "Vul het contactformulier in",
+        "desc": "Laat uw gegevens en een korte toelichting achter. Voor een eerste kennismaking hoeft u nog geen documenten te uploaden."
       },
       {
-        "title": "Ontvang",
-        "desc": "Ontvang de fondsen."
+        "title": "Persoonlijke beoordeling & reactie",
+        "desc": "Ons team bekijkt uw aanvraag binnen 24 uur en neemt discreet per e-mail of telefonisch contact met u op."
       }
     ]
   },
   "form": {
-    "title": "Voorlopige aanvraag",
-    "subtitle": "Duurt slechts enkele seconden.",
+    "eyebrow": "Contact & aanvraag",
+    "title": "Vrijblijvend contact opnemen",
+    "subtitle": "Laat uw gegevens achter – wij nemen binnen 24 uur persoonlijk en discreet contact met u op.",
+    "trustPoints": [
+      "Gratis en vrijblijvende eerste beoordeling",
+      "Persoonlijke behandeling zonder geautomatiseerde afwijzingen",
+      "Vertrouwelijke verwerking volgens Europese privacywetgeving"
+    ],
     "fields": {
       "firstName": "Voornaam",
       "lastName": "Achternaam",
-      "email": "E-mail",
-      "phone": "Telefoon",
-      "amount": "Bedrag",
-      "months": "Maanden"
+      "email": "E-mailadres",
+      "phone": "Telefoonnummer",
+      "amount": "Gewenst bedrag",
+      "months": "Looptijd (maanden)",
+      "purpose": "Korte toelichting van uw project (optioneel)",
+      "purposePlaceholder": "Bijv. herfinanciering, renovatie, persoonlijk project..."
     },
     "errors": {
-      "required": "Vereist",
-      "email": "Ongeldige e-mail",
-      "phone": "Ongeldig telefoonnummer"
+      "required": "Vul dit verplichte veld in.",
+      "email": "Voer een geldig e-mailadres in.",
+      "phone": "Voer een geldig telefoonnummer in.",
+      "amountRange": "Bedrag tussen € 3.000 en € 100.000.",
+      "monthsRange": "Looptijd tussen 6 en 120 maanden.",
+      "submitFailed": "Verzenden lukt momenteel niet. Probeer het opnieuw of mail rechtstreeks naar info@unionkredit.pro."
     },
-    "submit": "Aanvraag verzenden",
-    "secureInfo": "Veilige informatie.",
+    "submit": "Vrijblijvend verzenden",
+    "submitting": "Aanvraag verzenden...",
+    "secureInfo": "Uw gegevens worden versleuteld verzonden en uitsluitend gebruikt voor de behandeling van uw aanvraag.",
     "success": {
-      "title": "Verzonden!",
-      "desc": "We nemen binnen 24u contact met u op."
+      "title": "Bedankt voor uw aanvraag",
+      "desc": "Wij hebben uw bericht goed ontvangen. Een adviseur van Union-Kredit neemt binnen 24 uur contact met u op.",
+      "newRequest": "Nieuwe aanvraag versturen"
     }
   },
-  "testimonials": {
-    "title": "Wat onze klanten zeggen",
-    "items": [
-      {
-        "name": "Sophie M.",
-        "role": "Ondernemer",
-        "text": "Snel en tegen 2%."
-      },
-      {
-        "name": "Marc D.",
-        "role": "Particulier",
-        "text": "Geen verrassingen."
-      },
-      {
-        "name": "Julia R.",
-        "role": "Investeerder",
-        "text": "Top service."
-      },
-      {
-        "name": "Antoine L.",
-        "role": "Ambachtsman",
-        "text": "Begrijpen de realiteit."
-      },
-      {
-        "name": "Marie C.",
-        "role": "Handelaar",
-        "text": "Kon snel renoveren."
-      },
-      {
-        "name": "Lucas B.",
-        "role": "Freelance",
-        "text": "Eenvoudig en efficiënt."
-      },
-      {
-        "name": "Carlos S.",
-        "role": "Architect",
-        "text": "De beste keuze voor mijn projecten."
-      },
-      {
-        "name": "Elena F.",
-        "role": "Arts",
-        "text": "Zeer snelle goedkeuring."
-      },
-      {
-        "name": "David G.",
-        "role": "Ingenieur",
-        "text": "Volledige transparantie."
-      },
-      {
-        "name": "Ana P.",
-        "role": "Ontwerper",
-        "text": "De simulator is uitstekend."
-      }
-    ]
-  },
-  "stats": {
-    "items": [
-      {
-        "value": "2%",
-        "label": "Vaste Rente"
-      },
-      {
-        "value": "24h",
-        "label": "Antwoord"
-      },
-      {
-        "value": "100%",
-        "label": "Online"
-      },
-      {
-        "value": "8000+",
-        "label": "Tevreden klanten"
-      }
-    ]
-  },
   "faq": {
-    "title": "Veelgestelde Vragen",
-    "subtitle": "Alles wat u moet weten.",
+    "eyebrow": "Veelgestelde vragen",
+    "title": "Duidelijke antwoorden vooraf",
+    "subtitle": "Belangrijke informatie over voorwaarden, documenten en doorlooptijd.",
     "items": [
       {
-        "q": "Documenten?",
-        "a": "Voorlopig geen."
+        "q": "Welke documenten moet ik bij de eerste aanvraag aanleveren?",
+        "a": "Voor het eerste contact zijn nog geen documenten nodig. Pas wanneer u na ons gesprek een concreet voorstel wenst, vragen wij om de gebruikelijke gegevens."
       },
       {
-        "q": "Vervroegde aflossing?",
-        "a": "Ja, zonder boete."
+        "q": "Ben ik ergens aan gebonden na het invullen van het formulier?",
+        "a": "Nee. De berekening en het contactformulier zijn volledig gratis en vrijblijvend. Een overeenkomst ontstaat pas na ondertekening van het definitieve voorstel."
       },
       {
-        "q": "Gegarandeerde rente?",
-        "a": "Ja, 2%."
+        "q": "Blijft de rente van 2,00 % gedurende de hele looptijd vast?",
+        "a": "Ja. Het afgesproken rentepercentage blijft vast over de gehele looptijd, zodat uw maandelijkse aflossing altijd voorspelbaar blijft."
       },
       {
-        "q": "Ontvangsttijd?",
-        "a": "48 tot 72u."
+        "q": "Kan ik vervroegd aflossen zonder boete?",
+        "a": "Ja, extra aflossingen of volledige vervroegde aflossing zijn in overleg mogelijk zonder extra boeterente."
       },
       {
-        "q": "Bindend?",
-        "a": "Nee."
+        "q": "Hoe snel worden de middelen overgemaakt?",
+        "a": "Na ontvangst van uw aanvraag reageren wij binnen 24 uur. Na definitieve goedkeuring en ondertekening vindt uitbetaling doorgaans binnen 48 tot 72 uur plaats."
       }
     ]
-  },
-  "ctaFinal": {
-    "title": "Klaar om uw toekomst te financieren?",
-    "subtitle": "Sluit u bij ons aan.",
-    "cta": "Nu aanvragen"
   },
   "footer": {
-    "about": "Union-Kredit vindt krediet opnieuw uit.",
+    "about": "Union-Kredit staat voor discrete, directe particuliere financiering met heldere voorwaarden in Nederland, Duitsland en Zwitserland.",
     "links": {
       "title": "Navigatie",
       "loans": "Leningen",
-      "howItWorks": "Hoe het werkt",
-      "reviews": "Beoordelingen"
+      "howItWorks": "Werkwijze",
+      "faq": "Veelgestelde vragen",
+      "contact": "Contactformulier"
     },
     "legal": {
       "title": "Juridisch",
-      "privacy": "Privacy",
-      "terms": "Voorwaarden"
+      "privacy": "Privacybeleid",
+      "terms": "Juridische voorwaarden"
     },
+    "contactTitle": "Direct contact",
     "copyright": "Alle rechten voorbehouden.",
-    "responsible": "Een krediet verbindt u en moet worden terugbetaald. Controleer uw terugbetalingscapaciteit voordat u zich verbindt.",
-    "contact": "Contact"
+    "responsible": "Let op: Geld lenen kost geld. Beoordeel uw terugbetalingscapaciteit zorgvuldig voordat u een verbintenis aangaat."
   },
   "legal": {
     "privacyTitle": "Privacybeleid",
-    "privacyBody": "Bij Kredit Union is het belangrijk voor ons dat u de keuze en controle heeft over de manier waarop wij uw persoonlijke gegevens verwerken. Ons gespecialiseerde juridische privacyteam bekijkt al onze producten in detail. Privacy maakt daarom integraal deel uit van deze producten.",
-    "termsTitle": "Juridische Mededelingen",
-    "termsBody": "Union-Kredit biedt online leningoplossingen tegen een vaste rente. Aanvragen worden serieus behandeld, gegevens worden beschermd en voorwaarden zijn duidelijk.",
+    "privacyBody": "Union-Kredit verwerkt uw persoonsgegevens vertrouwelijk en uitsluitend voor het beoordelen en beantwoorden van uw aanvraag conform de AVG. Uw gegevens worden niet gedeeld met onbevoegde derden. U kunt te allen tijde inzage of verwijdering aanvragen via info@unionkredit.pro.",
+    "termsTitle": "Juridische voorwaarden",
+    "termsBody": "De weergegeven berekeningen op unionkredit.pro dienen uitsluitend ter indicatie. Individuele leningsovereenkomsten tussen particuliere partijen komen tot stand onder voorbehoud van een positieve krediet- en identiteitsbeoordeling en schriftelijke bevestiging.",
     "close": "Sluiten"
   }
 }
