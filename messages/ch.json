@@ -124,7 +124,7 @@
       "phone": "Bitte geben Sie eine gültige Telefonnummer ein.",
       "amountRange": "Betrag zwischen CHF 3'000 und CHF 100'000.",
       "monthsRange": "Laufzeit zwischen 6 und 120 Monaten.",
-      "submitFailed": "Der Versand ist aktuell nicht möglich. Bitte versuchen Sie es erneut oder schreiben Sie direkt an info@unionkredit.pro."
+      "submitFailed": "Der Versand ist aktuell nicht möglich. Bitte versuchen Sie es erneut oder schreiben Sie direkt an unionkkredit@gmail.com."
     },
     "submit": "Anfrage unverbindlich senden",
     "submitting": "Anfrage wird gesendet...",
@@ -182,9 +182,9 @@
   },
   "legal": {
     "privacyTitle": "Datenschutzerklärung",
-    "privacyBody": "Union-Kredit verarbeitet Ihre Personendaten vertraulich und ausschliesslich zweckgebunden zur Prüfung und Beantwortung Ihrer Finanzierungsanfrage gemäss geltendem Datenschutzrecht. Eine Weitergabe an unbeteiligte Dritte erfolgt nicht. Auskunfts- oder Löschungsbegehren können Sie jederzeit an info@unionkredit.pro richten.",
+    "privacyBody": "Union-Kredit verarbeitet Ihre Personendaten vertraulich und ausschliesslich zweckgebunden zur Prüfung und Beantwortung Ihrer Finanzierungsanfrage gemäss geltendem Datenschutzrecht. Eine Weitergabe an unbeteiligte Dritte erfolgt nicht. Auskunfts- oder Löschungsbegehren können Sie jederzeit an unionkkredit@gmail.com richten.",
     "termsTitle": "Rechtliche Hinweise",
-    "termsBody": "Die dargestellten Berechnungen auf unionkredit.pro dienen der unverbindlichen Orientierung in CHF. Individuelle Finanzierungsvereinbarungen zwischen privaten Parteien erfolgen vorbehaltlich einer positiven Bonitäts- und Identitätsprüfung sowie schriftlicher Bestätigung.",
+    "termsBody": "Die dargestellten Berechnungen auf union-kredit.life dienen der unverbindlichen Orientierung in CHF. Individuelle Finanzierungsvereinbarungen zwischen privaten Parteien erfolgen vorbehaltlich einer positiven Bonitäts- und Identitätsprüfung sowie schriftlicher Bestätigung.",
     "close": "Schliessen"
   }
 }

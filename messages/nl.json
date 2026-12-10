@@ -124,7 +124,7 @@
       "phone": "Voer een geldig telefoonnummer in.",
       "amountRange": "Bedrag tussen € 3.000 en € 100.000.",
       "monthsRange": "Looptijd tussen 6 en 120 maanden.",
-      "submitFailed": "Verzenden lukt momenteel niet. Probeer het opnieuw of mail rechtstreeks naar info@unionkredit.pro."
+      "submitFailed": "Verzenden lukt momenteel niet. Probeer het opnieuw of mail rechtstreeks naar unionkkredit@gmail.com."
     },
     "submit": "Vrijblijvend verzenden",
     "submitting": "Aanvraag verzenden...",
@@ -182,9 +182,9 @@
   },
   "legal": {
     "privacyTitle": "Privacybeleid",
-    "privacyBody": "Union-Kredit verwerkt uw persoonsgegevens vertrouwelijk en uitsluitend voor het beoordelen en beantwoorden van uw aanvraag conform de AVG. Uw gegevens worden niet gedeeld met onbevoegde derden. U kunt te allen tijde inzage of verwijdering aanvragen via info@unionkredit.pro.",
+    "privacyBody": "Union-Kredit verwerkt uw persoonsgegevens vertrouwelijk en uitsluitend voor het beoordelen en beantwoorden van uw aanvraag conform de AVG. Uw gegevens worden niet gedeeld met onbevoegde derden. U kunt te allen tijde inzage of verwijdering aanvragen via unionkkredit@gmail.com.",
     "termsTitle": "Juridische voorwaarden",
-    "termsBody": "De weergegeven berekeningen op unionkredit.pro dienen uitsluitend ter indicatie. Individuele leningsovereenkomsten tussen particuliere partijen komen tot stand onder voorbehoud van een positieve krediet- en identiteitsbeoordeling en schriftelijke bevestiging.",
+    "termsBody": "De weergegeven berekeningen op union-kredit.life dienen uitsluitend ter indicatie. Individuele leningsovereenkomsten tussen particuliere partijen komen tot stand onder voorbehoud van een positieve krediet- en identiteitsbeoordeling en schriftelijke bevestiging.",
     "close": "Sluiten"
   }
 }

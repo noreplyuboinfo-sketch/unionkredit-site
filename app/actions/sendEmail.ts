@@ -66,8 +66,8 @@ export async function sendEmailAction(formData: {
     const safePurpose = purpose.trim() ? escapeHtml(purpose.trim()) : '—';
 
     const { data, error } = await resend.emails.send({
-      from: 'Union-Kredit Form <contact@unionkredit.pro>',
-      to: 'info@unionkredit.pro',
+      from: 'Union-Kredit <contact@union-kredit.life>',
+      to: 'unionkkredit@gmail.com',
       replyTo: email.trim(),
       subject: `[${cfg.shortLabel} · ${cfg.currencyCode}] Demande de prêt - ${firstName.trim()} ${lastName.trim()}`,
       html: `

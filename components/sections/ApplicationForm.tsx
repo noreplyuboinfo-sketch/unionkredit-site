@@ -130,11 +130,11 @@ export function ApplicationForm() {
                 E-Mail
               </div>
               <a
-                href="mailto:info@unionkredit.pro"
+                href="mailto:unionkkredit@gmail.com"
                 className="inline-flex items-center gap-2 text-sm sm:text-base font-semibold text-ink hover:text-brand transition-colors"
               >
                 <Mail className="w-4 h-4 text-brand shrink-0" />
-                <span>info@unionkredit.pro</span>
+                <span>unionkkredit@gmail.com</span>
               </a>
             </div>
           </Reveal>

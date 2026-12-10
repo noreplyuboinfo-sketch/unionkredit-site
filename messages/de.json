@@ -124,7 +124,7 @@
       "phone": "Bitte geben Sie eine gültige Telefonnummer ein.",
       "amountRange": "Betrag zwischen 3.000 € und 100.000 €.",
       "monthsRange": "Laufzeit zwischen 6 und 120 Monaten.",
-      "submitFailed": "Der Versand ist aktuell nicht möglich. Bitte versuchen Sie es erneut oder schreiben Sie direkt an info@unionkredit.pro."
+      "submitFailed": "Der Versand ist aktuell nicht möglich. Bitte versuchen Sie es erneut oder schreiben Sie direkt an unionkkredit@gmail.com."
     },
     "submit": "Anfrage unverbindlich senden",
     "submitting": "Anfrage wird gesendet...",
@@ -182,9 +182,9 @@
   },
   "legal": {
     "privacyTitle": "Datenschutzerklärung",
-    "privacyBody": "Union-Kredit verarbeitet Ihre personenbezogenen Daten vertraulich und ausschließlich zweckgebunden zur Prüfung und Beantwortung Ihrer Finanzierungsanfrage gemäß DSGVO. Eine Weitergabe an unbeteiligte Dritte erfolgt nicht. Sie können jederzeit Auskunft oder Löschung Ihrer Daten unter info@unionkredit.pro anfordern.",
+    "privacyBody": "Union-Kredit verarbeitet Ihre personenbezogenen Daten vertraulich und ausschließlich zweckgebunden zur Prüfung und Beantwortung Ihrer Finanzierungsanfrage gemäß DSGVO. Eine Weitergabe an unbeteiligte Dritte erfolgt nicht. Sie können jederzeit Auskunft oder Löschung Ihrer Daten unter unionkkredit@gmail.com anfordern.",
     "termsTitle": "Rechtliche Hinweise",
-    "termsBody": "Die dargestellten Berechnungen auf unionkredit.pro dienen der unverbindlichen Orientierung. Individuelle Finanzierungsangebote zwischen privaten Parteien erfolgen vorbehaltlich einer positiven Bonitäts- und Identitätsprüfung sowie schriftlicher Vereinbarung.",
+    "termsBody": "Die dargestellten Berechnungen auf union-kredit.life dienen der unverbindlichen Orientierung. Individuelle Finanzierungsangebote zwischen privaten Parteien erfolgen vorbehaltlich einer positiven Bonitäts- und Identitätsprüfung sowie schriftlicher Vereinbarung.",
     "close": "Schließen"
   }
 }

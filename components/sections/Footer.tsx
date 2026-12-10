@@ -85,11 +85,11 @@ export function Footer() {
               {t('contactTitle')}
             </h4>
             <a
-              href="mailto:info@unionkredit.pro"
+              href="mailto:unionkkredit@gmail.com"
               className="inline-flex items-center gap-2 text-sm text-slate-300 hover:text-white transition-colors"
             >
               <Mail className="w-4 h-4 text-blue-400 shrink-0" />
-              <span>info@unionkredit.pro</span>
+              <span>unionkkredit@gmail.com</span>
             </a>
           </div>
         </div>
